@@ -28,29 +28,31 @@ export default function LocationAdvantage() {
       <h2 className="skew-head reveal"><span>Location Advantage</span></h2>
       <div className="head-line reveal" />
 
-      <div className="max-w-7xl mx-auto px-4">
-        <div className="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-8 items-center">
+      <div className="max-w-6xl mx-auto px-4">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-stretch">
 
-          {/* Left: Real Google Maps embed */}
-          <div className="reveal-left">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl" style={{ height: "420px" }}>
+          {/* Left: 360° Virtual Tour */}
+          <div className="reveal-left flex flex-col">
+            {/* 360° Virtual Tour — stretches to match right column height */}
+            <div className="relative rounded-2xl overflow-hidden shadow-2xl flex-1" style={{ minHeight: "380px" }}>
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3762.5!2d72.8397!3d19.3654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7af1b1b1b1b1b%3A0x0!2sSunteck+OneWorld%2C+Naigaon+West%2C+Maharashtra!5e0!3m2!1sen!2sin!4v1"
-                width="100%"
-                height="100%"
-                style={{ border: 0, display: "block" }}
+                src="https://fisheye360.in/view/Sunteck_Naigaon/"
+                title="Sunteck OneWorld – 360° Virtual Tour"
+                className="absolute inset-0 w-full h-full"
+                style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Sunteck OneWorld – Naigaon West Location"
               />
+              <div className="absolute top-3 left-3 bg-gold text-white text-xs font-bold px-3 py-1.5 rounded-full tracking-wide shadow">
+                🔄 360° Virtual Tour
+              </div>
             </div>
-            {/* Open in Maps button below iframe */}
+            {/* Open in Maps button below */}
             <a
               href="https://www.google.com/maps/search/Sunteck+OneWorld+Naigaon+West/@19.3654,72.8422,16z"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-3 inline-flex items-center gap-2 text-xs font-semibold text-white px-4 py-2 rounded-lg"
+              className="mt-3 self-start inline-flex items-center gap-2 text-xs font-semibold text-white px-4 py-2 rounded-lg"
               style={{ background: "var(--navy)" }}
             >
               <FaExternalLinkAlt size={11} />
@@ -59,13 +61,13 @@ export default function LocationAdvantage() {
           </div>
 
           {/* Right: Distance list */}
-          <div className="reveal-right">
+          <div className="reveal-right flex flex-col justify-center">
             <p className="text-gold font-semibold tracking-widest uppercase text-xs mb-3">Connectivity</p>
             <h3 className="font-playfair text-2xl md:text-3xl font-bold text-navy mb-6">
               Strategic Location, <span className="text-gold">Unmatched Access</span>
             </h3>
 
-            <div className="space-y-2">
+            <div className="space-y-3">
               {locationPoints.map((point, i) => (
                 <div key={i} className="loc-item reveal" style={{ transitionDelay: `${i * 80}ms` }}>
                   <div className="shrink-0 w-8 h-8 rounded-full bg-gold/15 flex items-center justify-center text-gold">
@@ -79,21 +81,25 @@ export default function LocationAdvantage() {
               ))}
             </div>
 
-            <div className="mt-6 p-4 rounded-xl bg-navy text-white text-sm">
-              <p className="font-semibold text-gold mb-1">Naigaon West, Maharashtra</p>
-              <p className="text-white/70 text-xs leading-relaxed">
-                Naigaon enjoys excellent connectivity via railways, roadways, and upcoming metro infrastructure connecting it to the broader MMR region.
-              </p>
-              <a
-                href="https://www.google.com/maps/search/Sunteck+OneWorld+Naigaon+West/@19.3654,72.8422,16z"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 mt-3 text-gold text-xs font-semibold hover:underline"
-              >
-                <FaLink size={11} />
-                View on Google Maps
-              </a>
-            </div>
+          </div>
+        </div>
+
+        {/* Centered info box below both columns */}
+        <div className="mt-8 reveal">
+          <div className="max-w-2xl mx-auto p-5 rounded-xl bg-navy text-white text-sm text-center">
+            <p className="font-semibold text-gold mb-1 text-base">Naigaon West, Maharashtra</p>
+            <p className="text-white/70 text-xs leading-relaxed">
+              Naigaon enjoys excellent connectivity via railways, roadways, and upcoming metro infrastructure connecting it to the broader MMR region.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/Sunteck+OneWorld+Naigaon+West/@19.3654,72.8422,16z"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 mt-3 text-gold text-xs font-semibold hover:underline"
+            >
+              <FaLink size={11} />
+              View on Google Maps
+            </a>
           </div>
         </div>
       </div>

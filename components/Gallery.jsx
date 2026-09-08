@@ -87,8 +87,15 @@ export default function Gallery({ onLightbox }) {
             <div className="flex transition-transform duration-700 ease-in-out" style={{ transform: `translateX(-${elevCurrent * 100}%)` }}>
               {galleryElevation.map((img) => (
                 <div key={img.id} className="min-w-full cursor-zoom-in" onClick={() => onLightbox?.(img.src, img.alt)}>
-                  <div className="relative w-full h-80 md:h-[480px]">
-                    <Image src={img.src} alt={img.alt} fill className="object-cover" sizes="100vw" />
+                  <div className="relative w-full" style={{ height: "520px" }}>
+                    <Image
+                      src={img.src}
+                      alt={img.alt}
+                      fill
+                      quality={100}
+                      className="object-cover object-center"
+                      sizes="100vw"
+                    />
                   </div>
                 </div>
               ))}

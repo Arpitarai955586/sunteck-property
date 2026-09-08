@@ -48,31 +48,50 @@ export default function ProjectHighlights() {
       <h2 className="skew-head reveal"><span>Project Highlights</span></h2>
       <div className="head-line reveal" />
 
-      <div className="max-w-7xl mx-auto px-4">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
-          {/* Image */}
-          <div className="reveal-left">
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3]">
-              <Image src="/images/highlight.jpg" alt="Sunteck OneWorld – Project Highlight" fill className="object-cover hover:scale-105 transition-transform duration-700" sizes="(max-width: 1024px) 100vw, 50vw" />
-              {/* <div className="absolute top-4 left-4 bg-gold text-white text-xs font-bold px-3 py-1.5 rounded-full tracking-wide"></div> */}
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-stretch">
+
+          {/* ── Left: Image ── */}
+          <div className="reveal-left flex flex-col">
+            {/* group on container so zoom applies cleanly to image inside */}
+            <div
+              className="group relative rounded-2xl overflow-hidden shadow-2xl flex-1"
+              style={{ minHeight: "320px" }}
+            >
+              <Image
+                src="/images/highlight.jpg"
+                alt="Sunteck OneWorld – Project Highlight"
+                fill
+                quality={100}
+                className="object-cover transition-transform duration-700 ease-in-out group-hover:scale-110"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 100vw, 50vw"
+              />
+              {/* subtle overlay on hover */}
+              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-all duration-700 pointer-events-none" />
             </div>
           </div>
 
-          {/* USP Grid */}
-          <div className="reveal-right">
-            <p className="text-gold font-semibold tracking-widest uppercase text-xs mb-3">Why Choose Us</p>
-            <h3 className="font-playfair text-3xl font-bold text-navy mb-6 leading-tight">
-              An Address That Defines <span className="text-gold">Aspirational Living</span>
+          {/* ── Right: USP Grid ── */}
+          <div className="reveal-right flex flex-col justify-center gap-4">
+            <p className="text-gold font-semibold tracking-widest uppercase text-xs">Why Choose Us</p>
+            <h3 className="font-playfair text-2xl sm:text-3xl font-bold text-navy leading-tight">
+              An Address That Defines{" "}
+              <span className="text-gold">Aspirational Living</span>
             </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
               {projectHighlights.map((item, i) => (
-                <div key={item.id} className="usp-card reveal" style={{ transitionDelay: `${i * 80}ms` }}>
-                  <span className="shrink-0 mt-0.5">{uspIcons[item.id]}</span>
+                <div
+                  key={item.id}
+                  className="usp-card reveal"
+                  style={{ transitionDelay: `${i * 80}ms` }}
+                >
+                  <span className="shrink-0">{uspIcons[item.id]}</span>
                   <p className="text-sm text-dark font-medium leading-snug">{item.title}</p>
                 </div>
               ))}
             </div>
           </div>
+
         </div>
       </div>
     </section>
