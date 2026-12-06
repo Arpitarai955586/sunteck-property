@@ -126,8 +126,8 @@ export default function ContactSection({ onEnquire }) {
                 </div>
                 <div>
                   <p className="text-gold font-semibold text-sm mb-1">Phone</p>
-                  <a href="tel:02265911830" className="text-white/80 hover:text-gold transition-colors text-sm">
-                     +91 8451058354
+                  <a href="tel:+917276622755" className="text-white/80 hover:text-gold transition-colors text-sm">
+                    +91 7276622755
                   </a>
                 </div>
               </div>
@@ -144,7 +144,7 @@ export default function ContactSection({ onEnquire }) {
                     rel="noopener noreferrer"
                     className="text-white/80 hover:text-gold transition-colors text-sm"
                   >
-                    +91 8451058354
+                    +91 7276622755
                   </a>
                 </div>
               </div>
