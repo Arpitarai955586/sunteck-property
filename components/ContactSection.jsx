@@ -127,7 +127,7 @@ export default function ContactSection({ onEnquire }) {
                 <div>
                   <p className="text-gold font-semibold text-sm mb-1">Phone</p>
                   <a href="tel:02265911830" className="text-white/80 hover:text-gold transition-colors text-sm">
-                    022-65911830
+                     +91 8451058354
                   </a>
                 </div>
               </div>

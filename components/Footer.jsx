@@ -62,7 +62,7 @@ export default function Footer({ onDisclaimer }) {
             <div className="space-y-2 text-sm text-white/60 mb-4">
               <p>
                 <a href="tel:02265911830" className="inline-flex items-center gap-2 hover:text-gold transition-colors justify-center md:justify-end">
-                  <FaPhone size={14} className="text-gold" /> 022-65911830
+                  <FaPhone size={14} className="text-gold" /> +91 7276622755
                 </a>
               </p>
               <p>
