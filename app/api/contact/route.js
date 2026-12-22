@@ -55,7 +55,7 @@ function buildEmailHTML({ name, mobile, email, source, timestamp }) {
 <body>
   <div class="card">
     <div class="header">
-      <h1>🏠 New Enquiry — Sunteck OneWorld</h1>
+      <h1>🏠 New Enquiry — Sunteck Ultra World</h1>
       <p>You have received a new lead from the website</p>
     </div>
     <div class="body">
@@ -82,7 +82,7 @@ function buildEmailHTML({ name, mobile, email, source, timestamp }) {
       <div class="row">
         <span class="label">WhatsApp</span>
         <span class="value">
-          <a href="https://wa.me/91${mobile}?text=${encodeURIComponent(`Hi ${name}, thank you for enquiring about Sunteck OneWorld. Our team will reach you shortly!`)}"
+          <a href="https://wa.me/91${mobile}?text=${encodeURIComponent(`Hi ${name}, thank you for enquiring about Sunteck Ultra World. Our team will reach you shortly!`)}"
              style="display:inline-block;background:#25D366;color:white;padding:8px 16px;border-radius:6px;text-decoration:none;font-size:13px;">
             💬 Reply on WhatsApp
           </a>
@@ -90,7 +90,7 @@ function buildEmailHTML({ name, mobile, email, source, timestamp }) {
       </div>
     </div>
     <div class="footer">
-      <p>Sunteck OneWorld • ariptarai@gmail.com • This is an automated notification.</p>
+      <p>Sunteck Ultra World • ariptarai@gmail.com • This is an automated notification.</p>
     </div>
   </div>
 </body>
@@ -133,17 +133,17 @@ export async function POST(request) {
 
     // ── 1. Send Email Notification ────────────────────────────────────────────
     const emailResult = await transporter.sendMail({
-      from: `"Sunteck OneWorld Website" <${process.env.EMAIL_USER}>`,
+      from: `"Sunteck Ultra World Website" <${process.env.EMAIL_USER}>`,
       to: process.env.EMAIL_TO,
       replyTo: email,
-      subject: `🏠 New Enquiry: ${name} — Sunteck OneWorld`,
+      subject: `🏠 New Enquiry: ${name} — Sunteck Ultra World`,
       html: buildEmailHTML({ name, mobile, email, source, timestamp }),
       text: `New Enquiry\n\nName: ${name}\nMobile: ${mobile}\nEmail: ${email}\nSource: ${source}\nTime: ${timestamp}`,
     });
 
     // ── 2. Send WhatsApp Notification ─────────────────────────────────────────
     const whatsappMessage =
-      `🏠 *New Enquiry - Sunteck OneWorld*\n\n` +
+      `🏠 *New Enquiry - Sunteck Ultra World*\n\n` +
       `👤 *Name:* ${name}\n` +
       `📞 *Mobile:* ${mobile}\n` +
       `✉️ *Email:* ${email}\n` +

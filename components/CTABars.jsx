@@ -9,7 +9,7 @@ export function MobileStickyBar({ onEnquire }) {
       style={{ boxShadow: "0 -4px 20px rgba(0,0,0,0.2)" }}
     >
       <a
-        href="tel:02265911830"
+        href="tel:+917276622755"
         className="flex-1 flex items-center justify-center gap-2 py-4 text-white font-semibold text-sm"
         style={{ background: "var(--navy)" }}
         aria-label="Call Now"
@@ -54,9 +54,9 @@ export function BrochureSideButton({ onBrochure }) {
 }
 
 export function FloatingSideButton() {
-  const whatsappNumber = "919026784051";
+  const whatsappNumber = "917276622755";
   const whatsappMessage = encodeURIComponent(
-    "Hello! I am interested in Sunteck OneWorld. Please share more details."
+    "Hello! I am interested in Sunteck Ultra World. Please share more details."
   );
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 

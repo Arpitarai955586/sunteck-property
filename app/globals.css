@@ -4,6 +4,8 @@
   --font-sans: "Inter", sans-serif;
   --font-playfair: "Playfair Display", serif;
   --color-gold: #c8902d;
+  --color-gold-light: #e0aa52;
+  --color-gold-dark: #9e6f1e;
   --color-navy: #1a1a2e;
 }
 
@@ -375,6 +377,19 @@
 
 .animate-pulse-gold {
   animation: pulse-gold 2s ease-in-out infinite;
+}
+
+@keyframes kenBurns {
+  from { transform: scale(1); }
+  to { transform: scale(1.12); }
+}
+
+.animate-ken-burns {
+  animation: kenBurns 6s ease-out forwards;
+}
+
+.animate-hero-text {
+  animation: slideUp 0.9s ease-out both;
 }
 
 /* ── Side Drawer ── */

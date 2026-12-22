@@ -201,7 +201,7 @@ export function EnquireModal({ open, onClose }) {
   return (
     <Modal open={open} onClose={onClose} title="Enquire Now">
       <p className="text-gray-500 text-sm mb-5">
-        Please enter your details to know more about Sunteck OneWorld&apos;s Latest Offerings.
+        Please enter your details to know more about Sunteck Ultra World&apos;s Latest Offerings.
       </p>
       <LeadForm onClose={onClose} source="enquire" />
     </Modal>
@@ -212,7 +212,7 @@ export function PriceModal({ open, onClose }) {
   return (
     <Modal open={open} onClose={onClose} title="Get Carpet Area & Price Details">
       <p className="text-gray-500 text-sm mb-5">
-        Please enter your details to know more about Sunteck OneWorld&apos;s Latest Offerings.
+        Please enter your details to know more about Sunteck Ultra World&apos;s Latest Offerings.
       </p>
       <LeadForm onClose={onClose} source="price" />
     </Modal>
@@ -223,7 +223,7 @@ export function FloorModal({ open, onClose }) {
   return (
     <Modal open={open} onClose={onClose} title="Floor Plan Details">
       <p className="text-gray-500 text-sm mb-5">
-        Please enter your details to know more about Sunteck OneWorld Floor Plan.
+        Please enter your details to know more about Sunteck Ultra World Floor Plan.
       </p>
       <LeadForm onClose={onClose} source="floor" />
     </Modal>
@@ -234,7 +234,7 @@ export function BrochureModal({ open, onClose }) {
   return (
     <Modal open={open} onClose={onClose} title="Download Brochure">
       <p className="text-gray-500 text-sm mb-5">
-        Please enter your details to download the Sunteck OneWorld Brochure.
+        Please enter your details to download the Sunteck Ultra World Brochure.
       </p>
       <LeadForm onClose={onClose} source="brochure" />
     </Modal>

@@ -119,10 +119,40 @@ export default function Gallery({ onLightbox }) {
         <div role="tabpanel" hidden={activeTab !== 2}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 reveal">
             {galleryVideos.map((video) => (
-              <div key={video.id} className="rounded-2xl overflow-hidden shadow-lg">
-                <iframe width="100%" height="320" src={video.src} title={video.title}
-                  frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                  referrerPolicy="strict-origin-when-cross-origin" allowFullScreen className="block" />
+              <div key={video.id} className="rounded-2xl overflow-hidden shadow-lg bg-navy">
+                {video.type === "video" ? (
+                  <div className="relative h-[320px] overflow-hidden bg-black">
+                    <video
+                      src={video.src}
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      aria-hidden="true"
+                      className="absolute inset-0 w-full h-full object-cover blur-xl scale-125 opacity-60"
+                    />
+                    <video
+                      src={video.src}
+                      poster={video.poster}
+                      controls
+                      playsInline
+                      preload="metadata"
+                      className="relative mx-auto h-full aspect-[9/16] object-cover rounded-lg shadow-2xl block"
+                    />
+                  </div>
+                ) : (
+                  <iframe
+                    width="100%"
+                    height="320"
+                    src={video.src}
+                    title={video.title}
+                    frameBorder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen
+                    className="block"
+                  />
+                )}
                 <div className="p-3 bg-navy">
                   <p className="text-white/80 text-xs">{video.title}</p>
                 </div>

@@ -37,7 +37,7 @@ export default function LocationAdvantage() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl flex-1" style={{ minHeight: "380px" }}>
               <iframe
                 src="https://fisheye360.in/view/Sunteck_Naigaon/"
-                title="Sunteck OneWorld – 360° Virtual Tour"
+                title="Sunteck Ultra World – 360° Virtual Tour"
                 className="absolute inset-0 w-full h-full"
                 style={{ border: 0 }}
                 allowFullScreen
@@ -49,7 +49,7 @@ export default function LocationAdvantage() {
             </div>
             {/* Open in Maps button below */}
             <a
-              href="https://www.google.com/maps/search/Sunteck+OneWorld+Naigaon+West/@19.3654,72.8422,16z"
+              href="https://www.google.com/maps/search/Sunteck+Ultra+World+Naigaon+West/@19.3654,72.8422,16z"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-3 self-start inline-flex items-center gap-2 text-xs font-semibold text-white px-4 py-2 rounded-lg"
@@ -92,7 +92,7 @@ export default function LocationAdvantage() {
               Naigaon enjoys excellent connectivity via railways, roadways, and upcoming metro infrastructure connecting it to the broader MMR region.
             </p>
             <a
-              href="https://www.google.com/maps/search/Sunteck+OneWorld+Naigaon+West/@19.3654,72.8422,16z"
+              href="https://www.google.com/maps/search/Sunteck+Ultra+World+Naigaon+West/@19.3654,72.8422,16z"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 mt-3 text-gold text-xs font-semibold hover:underline"

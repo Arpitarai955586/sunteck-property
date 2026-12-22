@@ -87,7 +87,7 @@ export default function Navbar({ onEnquire }) {
             className="text-white text-xl font-bold"
             style={{ fontFamily: "var(--font-playfair)" }}
           >
-            Sunteck <span className="text-gold">OneWorld</span>
+            Sunteck <span className="text-gold">Ultra World</span>
           </span>
         </div>
         <ul className="flex flex-col gap-1">
@@ -142,7 +142,7 @@ export default function Navbar({ onEnquire }) {
                 className="text-gold text-sm md:text-base font-semibold tracking-widest uppercase"
                 style={{ fontFamily: "var(--font-playfair)" }}
               >
-                OneWorld
+                Ultra World
               </span>
             </div>
           </button>

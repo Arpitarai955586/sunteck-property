@@ -114,7 +114,7 @@ export default function ContactSection({ onEnquire }) {
                 <div>
                   <p className="text-gold font-semibold text-sm mb-1">Address</p>
                   <p className="text-white/70 text-sm leading-relaxed">
-                    Sunteck OneWorld,<br />
+                    Sunteck Ultra World,<br />
                     Tivri, Naigaon East, 401208
                   </p>
                 </div>
@@ -127,7 +127,7 @@ export default function ContactSection({ onEnquire }) {
                 <div>
                   <p className="text-gold font-semibold text-sm mb-1">Phone</p>
                   <a href="tel:+917276622755" className="text-white/80 hover:text-gold transition-colors text-sm">
-                    +91 7276622755
+                    +91 72766 22755
                   </a>
                 </div>
               </div>
@@ -139,12 +139,12 @@ export default function ContactSection({ onEnquire }) {
                 <div>
                   <p className="text-gold font-semibold text-sm mb-1">WhatsApp</p>
                   <a
-                    href="https://wa.link/j4b7tq"
+                    href={`https://wa.me/917276622755?text=${encodeURIComponent("Hello! I am interested in Sunteck Ultra World. Please share more details.")}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-white/80 hover:text-gold transition-colors text-sm"
                   >
-                    +91 7276622755
+                    +91 72766 22755
                   </a>
                 </div>
               </div>
@@ -168,7 +168,7 @@ export default function ContactSection({ onEnquire }) {
                 Enquire Now
               </h4>
               <p className="text-gray-500 text-sm mb-6">
-                Please enter your details to know more about Sunteck OneWorld&apos;s Latest Offerings.
+                Please enter your details to know more about Sunteck Ultra World&apos;s Latest Offerings.
               </p>
 
               {submitted ? (

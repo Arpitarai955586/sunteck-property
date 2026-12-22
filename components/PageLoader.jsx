@@ -28,7 +28,7 @@ export default function PageLoader() {
           </span>
           <br />
           <span className="font-playfair text-2xl font-semibold text-gold tracking-widest uppercase">
-            OneWorld
+            Ultra World
           </span>
         </div>
       </div>

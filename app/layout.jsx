@@ -14,13 +14,13 @@ const playfair = Playfair_Display({
 });
 
 export const metadata = {
-  title: "Sunteck OneWorld – Premium Luxury Township in Naigaon",
+  title: "Sunteck Ultra World – Premium Luxury Township in Naigaon",
   description:
-    "Discover Sunteck OneWorld, a 150-acre aspirational luxury township in Naigaon West with 1 & 2 BHK homes, world-class amenities, and excellent connectivity.",
+    "Discover Sunteck Ultra World, a 150-acre aspirational luxury township in Naigaon West with 1 & 2 BHK homes, world-class amenities, and excellent connectivity.",
   keywords:
-    "Sunteck OneWorld, luxury township Naigaon, 1BHK 2BHK flats Naigaon, premium homes Mumbai, Sunteck Realty",
+    "Sunteck Ultra World, luxury township Naigaon, 1BHK 2BHK flats Naigaon, premium homes Mumbai, Sunteck Realty",
   openGraph: {
-    title: "Sunteck OneWorld – Premium Luxury Township",
+    title: "Sunteck Ultra World – Premium Luxury Township",
     description:
       "150-acre luxury township in Naigaon. Ultra-spacious 1 & 2 BHK homes with world-class amenities.",
     type: "website",

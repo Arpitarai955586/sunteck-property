@@ -75,7 +75,7 @@ export default function Home() {
         <FloorPlans onFloorClick={() => setFloorOpen(true)} />
 
         {/* Amenities */}
-        <Amenities />
+        <Amenities onLightbox={openLightbox} onEnquire={() => setEnquireOpen(true)} />
 
         {/* Location Advantage */}
         <LocationAdvantage />

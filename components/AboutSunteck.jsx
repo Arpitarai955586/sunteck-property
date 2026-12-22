@@ -29,7 +29,7 @@ export default function AboutSunteck() {
       {/* Why Invest sub-section */}
       <div className="max-w-6xl mx-auto px-4 mb-16">
         <h2 className="skew-head reveal">
-          <span>Why Invest in Sunteck OneWorld</span>
+          <span>Why Invest in Sunteck Ultra World</span>
         </h2>
         <div className="head-line reveal" />
 

@@ -25,7 +25,7 @@ export default function Footer({ onDisclaimer }) {
             </div>
             <div className="text-xs text-white/60 leading-relaxed">
               <p className="font-semibold text-gold mb-1">Scan to Visit</p>
-              <p>Sunteck OneWorld</p>
+              <p>Sunteck Ultra World</p>
               <p>Official Website</p>
             </div>
           </div>
@@ -34,7 +34,7 @@ export default function Footer({ onDisclaimer }) {
           <div className="text-center">
             <div className="mb-4">
               <h3 className="font-playfair text-lg font-bold text-white mb-1">
-                Sunteck <span className="text-gold">OneWorld</span>
+                Sunteck <span className="text-gold">Ultra World</span>
               </h3>
               <p className="text-white/50 text-xs">Naigaon East, Maharashtra</p>
             </div>
@@ -61,18 +61,18 @@ export default function Footer({ onDisclaimer }) {
           <div className="text-center md:text-right">
             <div className="space-y-2 text-sm text-white/60 mb-4">
               <p>
-                <a href="tel:02265911830" className="inline-flex items-center gap-2 hover:text-gold transition-colors justify-center md:justify-end">
-                  <FaPhone size={14} className="text-gold" /> +91 7276622755
+                <a href="tel:+917276622755" className="inline-flex items-center gap-2 hover:text-gold transition-colors justify-center md:justify-end">
+                  <FaPhone size={14} className="text-gold" /> +91 72766 22755
                 </a>
               </p>
               <p>
                 <a
-                  href="https://wa.link/j4b7tq"
+                  href={`https://wa.me/917276622755?text=${encodeURIComponent("Hello! I am interested in Sunteck Ultra World. Please share more details.")}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 hover:text-gold transition-colors justify-center md:justify-end"
                 >
-                  <FaWhatsapp size={16} className="text-green-500" /> +91 7276622755
+                  <FaWhatsapp size={16} className="text-green-500" /> +91 72766 22755
                 </a>
               </p>
             </div>

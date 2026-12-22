@@ -60,7 +60,7 @@ export default function ProjectHighlights() {
             >
               <Image
                 src="/images/highlight.jpg"
-                alt="Sunteck OneWorld – Project Highlight"
+                alt="Sunteck Ultra World – Project Highlight"
                 fill
                 quality={100}
                 className="object-cover transition-transform duration-700 ease-in-out group-hover:scale-110"
